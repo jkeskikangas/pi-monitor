@@ -1,0 +1,15 @@
+{
+  "name": "@jkeskikangas/pi-monitor",
+  "version": "0.1.0",
+  "description": "Pi extension: background monitors that poll a shell command and notify the agent when it prints output (like Claude Code's Monitor tool).",
+  "keywords": ["pi-package", "pi", "pi-extension", "monitor", "watch"],
+  "license": "MIT",
+  "author": "Jarno Keskikangas",
+  "repository": { "type": "git", "url": "git+https://github.com/jkeskikangas/pi-monitor.git" },
+  "homepage": "https://github.com/jkeskikangas/pi-monitor#readme",
+  "bugs": { "url": "https://github.com/jkeskikangas/pi-monitor/issues" },
+  "type": "module",
+  "files": ["extensions", "README.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions/monitor.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
